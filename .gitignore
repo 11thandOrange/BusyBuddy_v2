@@ -30,7 +30,6 @@ web/database.sqlite
 # Ignore shopify files created during app dev
 .shopify/*
 .shopify.lock
-shopify.app.toml
 
 # Playwright
 extensions/bogo-shopify-app/tests/e2e/.playwright-output/

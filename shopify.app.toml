@@ -1,0 +1,40 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+#
+# This file is committed deliberately. Nothing in it is a secret - client_id is
+# public by design - and `shopify app deploy` pushes these values to the app's
+# settings in the Partner Dashboard, so keeping it in the repo is what makes
+# the app's URLs reviewable and changeable in code. It used to be gitignored
+# and written at deploy time from a SHOPIFY_APP_TOML secret, which meant a URL
+# change needed someone to hand-edit a secret.
+
+client_id = "3420c14f9c2a7ba0b6bbc3d1e0388be9"
+name = "BusyBuddy"
+application_url = "https://busybuddy.tech"
+embedded = true
+handle = "busybuddy-19"
+
+[webhooks]
+api_version = "2025-04"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/api/webhooks"
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_cart_transforms,write_checkouts,read_checkouts,read_customers,write_customers,read_price_rules,write_price_rules,read_discounts,write_discounts,read_files,write_files,read_fulfillments,write_fulfillments,write_inventory,read_inventory,read_orders,write_orders,read_products,write_products,read_publications,write_publications,read_reports,read_script_tags,write_script_tags,read_shipping,write_shipping,read_themes,write_themes"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://busybuddy.tech/auth/callback",
+  "https://busybuddy.tech/auth/shopify/callback",
+  "https://busybuddy.tech/api/auth/callback"
+]
+
+[app_proxy]
+url = "https://busybuddy.tech"
+subpath = "bogo-app"
+prefix = "apps"
