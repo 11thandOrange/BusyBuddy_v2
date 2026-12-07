@@ -57,37 +57,37 @@ const BundleDiscountActions = React.forwardRef(
       {
         name: "Sunshine",
         value: "sunshine",
-        image: "https://getbusybuddy.com/assets/Sunshine-BrfoRMEz.svg",
+        image: "https://busybuddy.tech/themes/sunshine.svg",
       },
       {
         name: "Watercolor",
         value: "watercolor",
-        image: "https://getbusybuddy.com/assets/Watercolor-2HbVdo2j.svg",
+        image: "https://busybuddy.tech/themes/watercolor.svg",
       },
       {
         name: "Abstract",
         value: "abstract",
-        image: "https://getbusybuddy.com/assets/Abstract-CSBeGGwo.svg",
+        image: "https://busybuddy.tech/themes/abstract.svg",
       },
       {
         name: "Christmas",
         value: "christmas",
-        image: "https://getbusybuddy.com/assets/Christmas-D4wXR0LX.svg",
+        image: "https://busybuddy.tech/themes/christmas.svg",
       },
       {
         name: "Circles",
         value: "circles",
-        image: "https://getbusybuddy.com/assets/Circles-uk8TMdjp.svg",
+        image: "https://busybuddy.tech/themes/circles.svg",
       },
       {
         name: "Holidays",
         value: "holidays",
-        image: "https://getbusybuddy.com/assets/Holidays-Dd-XSFt_.svg",
+        image: "https://busybuddy.tech/themes/holidays.svg",
       },
       {
         name: "Squares",
         value: "squares",
-        image: "https://getbusybuddy.com/assets/Squares-Db9SlI8F.svg",
+        image: "https://busybuddy.tech/themes/squares.svg",
       },
       { name: "Upload Image", value: "image-upload", icon: "➕" },
     ];
