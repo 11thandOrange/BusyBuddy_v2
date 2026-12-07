@@ -135,7 +135,7 @@ jobs:
           set -euo pipefail
           cd /home/bitnami/BusyBuddy_v2
           npm install
-          npm run deploy -- --force --no-color --client-id="${{ secrets.SHOPIFY_PROD_APP_CLIENT_ID }}"
+          npm run deploy -- --force --no-color --verbose --client-id="${{ secrets.SHOPIFY_PROD_APP_CLIENT_ID }}"
 
       - name: Report deployed commit
         run: |
