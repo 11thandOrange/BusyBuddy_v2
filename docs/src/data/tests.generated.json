@@ -13,8 +13,8 @@
     "name": "Backend unit/integration",
     "framework": "vitest",
     "path": "web/backend/**/*.test.js",
-    "fileCount": 27,
-    "description": "27 file(s) matching web/backend/**/*.test.js.",
-    "_sourceHash": "6172813f3ee81546935e85e042dbdd25caadbb0d"
+    "fileCount": 28,
+    "description": "28 file(s) matching web/backend/**/*.test.js.",
+    "_sourceHash": "da2934e4b52c6ded6355b8aa0c8844d4016bc38a"
   }
 ]
