@@ -38,3 +38,19 @@ redirect_urls = [
 url = "https://busybuddy.tech"
 subpath = "bogo-app"
 prefix = "apps"
+
+# Required from December 8, 2026 for apps that use a theme app extension,
+# script tags, an app proxy, or the write_themes scope - BusyBuddy uses all
+# four. Shopify delisted the app for not having it.
+#
+# allowed_sources declares the external servers the app's code loads from or
+# sends requests to ON THE ONLINE STORE. The storefront extension's own calls
+# are all relative, through the app proxy (/apps/bogo-app/...) and Shopify's
+# storefront endpoints (/cart/add.js, /products.json), so they need no entry.
+# busybuddy.tech is listed because the announcement bar's theme background
+# images are served from it and render on the storefront.
+#
+# allowed_navigation_hosts is deliberately omitted: it is optional, and the
+# extension links only to in-store paths (/collections/...), never off-site.
+[network_access]
+allowed_sources = [ "https://busybuddy.tech" ]
